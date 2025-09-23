@@ -2,7 +2,7 @@
     let result = document.getElementById("result");
  function check(){
     let num = Number(input.value);
-    if (isNaN(num)) {
+    if (isNaN(num) || num === '') {
         result.textContent = "Please enter a valid number";
         result.style.color = "orange";
         return;
